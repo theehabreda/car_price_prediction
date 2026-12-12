@@ -114,6 +114,6 @@ Text values use lowercase with underscores (the same cleaning the notebook appli
 
 ## Author
 
-**Ehab Reda**: Junior AI Engineer, Cairo, Egypt
+**Ehab Reda**: Junior ML Engineer, Cairo, Egypt
 LinkedIn: www.linkedin.com/in/theehabreda · GitHub: github.com/theehabreda
 
